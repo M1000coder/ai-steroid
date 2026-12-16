@@ -1,0 +1,63 @@
+# Copilot — 50 liens vérifiés
+
+> Liens obtenus via recherche web le 2026-12-16, URLs copiées des résultats. Prix, plans, limites et licences évoluent : revérifier sur le site officiel le jour d'usage avant tout usage payant ou commercial. Aucune donnée personnelle.
+
+1. Get started writing prompts in Microsoft Copilot — https://go.microsoft.com/fwlink/?linkid=2300359&clcid=0x409&culture=en-us&country=us — Guide officiel Microsoft : objectif, contexte, attentes, source. — Lecture gratuite ; fonctions selon licence Copilot.
+2. Microsoft 365 Copilot Prompts: Goal, Context, Source — https://explainx.ai/blog/how-to-write-prompts-microsoft-365-copilot-guide-2026 — Méthode et raccourcis de référence fichiers/réunions par application. — Article gratuit à la lecture ; revérifier licence requise.
+3. Write an effective prompt (Microsoft Learn) — https://learn.microsoft.com/en-us/training/modules/write-effective-prompts-do-more-prompting/2-write-effective-prompt — Module officiel d'entraînement au prompting Copilot Chat. — Gratuit ; données d'organisation selon licence.
+4. Write prompts that get results (Microsoft Learn) — https://learn.microsoft.com/en-us/training/modules/get-ready-work-microsoft-365-copilot/4-write-prompts-that-get-results — Cadre en quatre éléments appliqué à Word, Excel, Teams, Outlook. — Gratuit ; accès données selon licence.
+5. Writing Copilot prompts: model, examples and exercises — https://www.copilotcursus.nl/en/copilot-prompts-schrijven — Exemples et exercices de prompts, en anglais/néerlandais. — Page gratuite ; formation éventuelle payante à vérifier.
+6. Bien parler à Copilot : prompts efficaces — https://techniciens-du-net.com/fr/formations/microsoft-copilot/bien-parler-a-copilot/ — Recette contexte/objectif/format/ton et modes de conversation, en français. — Lecture gratuite ; offre de formation à vérifier.
+7. 14 façons d'utiliser Microsoft Copilot plus efficacement au travail — https://www.eweek.com/fr/news/14-facons-dutiliser-microsoft-copilot-plus-efficacement-au-travail/ — 14 prompts prêts à l'emploi pour le travail. — Article gratuit ; certaines fonctions selon licence.
+8. 50 prompts Copilot pour Word, Excel, Outlook, Teams et PowerPoint — https://proactiveacademy.fr/blog/ia/25-prompts-copilot-office/ — Bibliothèque classée par application avec niveau de licence. — Lecture gratuite ; vérifier licence par prompt.
+9. Prompts Copilot : exemples et conseils (IONOS) — https://www.ionos.fr/digitalguide/sites-internet/creation-de-sites-internet/prompts-copilot/ — Exemples avant/après et formulation précise, en français. — Guide gratuit ; produit Copilot selon plan.
+10. Prompt engineering for GitHub Copilot — https://docs.github.com/en/copilot/concepts/prompting-and-context/prompt-engineering — Docs officielles : contexte, exemples, découpage, validation du code. — Lecture gratuite ; GitHub Copilot selon plan.
+11. GitHub Copilot best practices — https://www.bankyblueprints.com/github/copilot/best-practices/ — Prompts, instructions de dépôt, sécurité et gouvernance d'équipe. — Article gratuit ; vérifier les docs GitHub.
+12. Prompt Engineering for Copilot (GH-300 notes) — https://ai.noblerworks.com/certifications/github/copilot/notes/06-prompt-engineering-for-copilot/ — Cadre Single/Specific/Short/Surround et anti-patterns. — Notes gratuites ; certification éventuellement payante.
+13. GitHub Copilot Train-the-Trainer slides — https://microsoft.github.io/frontier-ghcp-ttt-rvas/sessions/session-m1-03-prompt-engineering/slides/ — Prompt comme demande de travail relisible : intention, contexte, contraintes, exemples. — Slides gratuites ; licence du dépôt à vérifier.
+14. Copilot Chat: Prompt Engineering & Everyday Superpowers — https://hetanshtechnologie.github.io/tutorials/github-copilot/chapters/4-chat-prompt-power.html — Tutoriel : contexte, tests, gabarit de brief avant génération. — Tutoriel gratuit ; Copilot selon plan.
+15. 7 Excel Copilot Tips to Save Time (YouTube) — https://www.youtube.com/watch?v=a8GxmaG_oog — Nettoyer des données, formules et tableaux de bord dans Excel. — Vidéo gratuite ; fonctions selon licence M365.
+16. 15 Microsoft Copilot Tips & Tricks (résumé vidéo) — https://glimpse.wozart.com/v/36rvv8de — Résumé de vidéo : modes, prompts planifiés, fichiers, applications M365. — Résumé gratuit ; vérifier la vidéo/source.
+17. What Is Microsoft Copilot Best YouTube Tutorials — https://www.emergingtechhowto.com/watch/what-is-microsoft-copilot/ — Sélection de tutoriels YouTube débutants et avancés. — Page gratuite ; prix cités à revérifier.
+18. Mastering Microsoft 365 Copilot: Tips, Tricks & Updates — https://chrismenardtraining.com/post/mastering-microsoft-365-copilot-tips-tricks-fresh-updates/ — Session pratique Excel, Notebooks, PowerPoint, agents. — Page gratuite ; formation éventuelle payante.
+19. Manage Copilot Studio community operations — https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/community-operations — Animer forums, office hours et champions Copilot Studio. — Docs gratuites ; Copilot Studio selon licence.
+20. Tips for engaging conversation with Copilot — https://learn.microsoft.com/en-us/training/modules/get-started-with-copilot/5-tips-for-engaging-conversation-with-copilot — Module officiel : objectifs, contexte, sources, style, dialogue. — Gratuit ; fonctions selon licence.
+21. Seven Tips for Having a Great Conversation with Copilot — https://www.microsoft.com/en-us/worklab/seven-tips-for-having-a-great-conversation-with-copilot — Sept conseils Microsoft WorkLab pour converser avec Copilot. — Article gratuit ; produit selon plan.
+22. Tips from Microsoft (Support) — https://support.microsoft.com/en-us/microsoft-365-copilot/tips-from-microsoft — Itérer, langage positif, vérifier et assumer le résultat final. — Support gratuit ; fonctions selon licence.
+23. Prompts para Copilot: guía con ejemplos — https://guiaprompts.es/prompts-copilot/ — Guide espagnol des quatre parties du prompt. — Lecture gratuite ; fonctions selon licence.
+24. Prompts para Copilot (IONOS España) — https://www.ionos.es/digitalguide/paginas-web/creacion-de-paginas-web/prompts-para-copilot/ — Exemples espagnols faible/fort et galerie de prompts. — Guide gratuit ; produit selon plan.
+25. Cómo escribir buenos prompts para Microsoft Copilot — https://tutorialscenter.com/es/microsoft-copilot/writing-copilot-prompts — Leçon espagnole : motifs, exemples, une tâche à la fois. — Lecture gratuite ; fonctions selon licence.
+26. Cómo Usar Microsoft Copilot: Prompts, Apps y Planes — https://geteasyprompt.com/es/blog/como-usar-microsoft-copilot/ — Versions, modes et limites par application, en espagnol. — Guide gratuit ; plans à revérifier.
+27. Copilot-Prompts (IONOS Deutschland) — https://www.ionos.de/digitalguide/websites/webseiten-erstellen/copilot-prompts/ — Guide allemand objectif/contexte/source/attentes. — Lecture gratuite ; produit selon plan.
+28. 50 Copilot Prompts für mehr Produktivität — https://skillday.de/copilot-prompts/ — 50 prompts allemands classés par objectif de travail. — Page gratuite ; disponibilité selon licence/IT.
+29. Copilot Prompts für Word, Excel, Outlook, Teams — https://www.hco.de/blog/microsoft-copilot-richtig-nutzen-die-kunst-des-prompt-schreibens-fur-word-excel-outlook-teams — Exemples allemands par application et erreurs fréquentes. — Article gratuit ; licence entreprise éventuelle.
+30. Copilot-Prompt erstellen – so geht's — https://tippsling.de/copilot-prompt-erstellen-so-gehts/ — Pas à pas allemand Windows/Edge/M365, référence fichier par « / ». — Guide gratuit ; versions selon plan.
+31. Create a new agent (Copilot Studio) — https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/build-new-agent — Docs officielles de création d'agent, instructions et publication. — Docs gratuites ; crédits Copilot possibles.
+32. Build Agents with Knowledge, Tools, Topics (lab) — https://microsoft.github.io/mcs-labs/labs/core-concepts-agent-knowledge-tools/ — Lab GitHub Copilot Studio : connaissances, outils, sujets. — Lab gratuit ; environnement licencié ou essai requis.
+33. How to Build an AI Agent in Copilot Studio — https://www.tsinfotechnologies.com/build-ai-agent-copilot-studio/ — Guide complet : licence, instructions, connaissances, publication. — Guide gratuit ; crédits/licence à vérifier.
+34. Lab MCS1 - First agent (Copilot Developer Camp) — https://microsoft.github.io/copilot-camp/pages/make/copilot-studio/01-first-agent/ — Premier agent Copilot Studio et publication Teams. — Lab gratuit mais annoncé en fin de vie ; vérifier la date.
+35. Create an Agent in Copilot Studio and Publish It — https://www.spguides.com/create-agent-using-microsoft-copilot-studio/ — Tutoriel UI récente, test, publication et erreurs. — Tutoriel gratuit ; crédits Copilot possibles.
+36. Microsoft Copilot Plans Explained — https://articles.mintflow.dev/articles/microsoft-copilot-plans-explained/ — Plans gratuits/payants et limites, vérifiés à date indiquée. — Article gratuit ; prix US à revérifier chez Microsoft.
+37. Microsoft Copilot pricing and plans — https://whathetech.net/ai-compare/tools/microsoft-copilot — Comparatif sourcé gratuit vs M365 Personal/Family/Premium/Pro. — Page gratuite ; prix à revérifier.
+38. Is Microsoft Copilot Free Limits and Plans — https://freakyjolly.com/is-microsoft-copilot-free/ — Ce qui est vraiment gratuit et ce que les plans débloquent. — Guide gratuit ; limites variables, à revérifier.
+39. Microsoft Copilot review: pricing, pros and cons — https://reviewramble.com/tools/microsoft-copilot — Avis, prix et limites, agents selon plan. — Article gratuit ; prix à revérifier.
+40. Custom instructions for GitHub Copilot — https://docs.github.com/en/copilot/concepts/prompting-and-context/custom-instructions — Docs officielles : instructions dépôt, chemin, agent, précédence. — Lecture gratuite ; Copilot selon plan.
+41. Copilot AGENTS.md Support — https://eztoolset.com/copilot-cloud-agent-supports-agents-md-what-changed-and-how-to-configure-it/ — AGENTS.md racine/imbriqué, périmètre et limites. — Guide gratuit ; vérifier les docs GitHub.
+42. AGENTS.md vs .agent.md — https://hiddedesmet.com/agent-md-explained — Règles de dépôt vs profils d'agents spécialisés. — Article gratuit ; support selon client/version.
+43. Prompts para o Copilot (Tetra Educação) — https://tetraeducacao.com.br/blog/prompts-para-copilot — Exemples portugais prêts à copier par application. — Article gratuit ; source selon version/licence.
+44. 10 comandos básicos Microsoft 365 Copilot — https://www.green.com.br/blog/microsoft-365-copilot-comandos-basicos/ — Dix prompts portugais Outlook/PowerPoint/Excel/Word/Teams. — Guide gratuit ; M365 Copilot selon licence.
+45. Como Usar o Microsoft Copilot — https://geteasyprompt.com/pt/blog/como-usar-o-microsoft-copilot/ — Versions, modes et limites en portugais. — Guide gratuit ; plans à revérifier.
+46. Como escrever bons prompts para o Microsoft Copilot — https://tutorialscenter.com/pt/microsoft-copilot/writing-copilot-prompts — Leçon portugaise quatre ingrédients et motifs. — Lecture gratuite ; fonctions selon licence.
+47. Data, Privacy, and Security for Microsoft Copilot — https://learn.microsoft.com/en-gb/copilot/plan/microsoft-365-copilot-privacy — Docs officielles : Graph, permissions, entraînement, résidence des données. — Lecture gratuite ; engagements selon contrat/licence.
+48. Copilot Privacy: What Microsoft Keeps — https://getequerry.app/guides/copilot-privacy — Distinguer compte personnel et compte travail, rétention, accès. — Guide gratuit sourcé ; revérifier les pages Microsoft.
+49. Is Copilot Safe for Confidential Information — https://www.pryv.ai/guides/is-copilot-safe-for-confidential-information — Compte travail vs grand public, sur-partage SharePoint/Teams, DLP. — Article gratuit ; politique interne à appliquer.
+50. Privacy FAQ for Microsoft Copilot — https://support.microsoft.com/en-au/microsoft-copilot/privacy-faq-for-microsoft-copilot — FAQ officielle historique, personnalisation, entraînement, suppression. — Support gratuit ; version d'app concernée à vérifier.
+
+## Protocole d'usage des 50 liens v6.0 (identique tous modèles)
+1. Chaque lien : titre, URL réelle, usage en une phrase, note gratuit/licence.
+2. Ouvrir la source avant de citer ; un lien mort ou non supporté est dit.
+3. Prix, licence, âge, conditions revérifiés sur la source officielle le
+   jour d'usage ; « gratuit » d'un créateur ne prouve rien.
+4. Idées réécrites, aucun texte/code/transcript tiers copié ; dépôt par
+   dépôt pour les licences, un catalogue libre ne libère pas ses liens.
+5. Tester l'astuce sur un cas réel avec/sans avant de l'adopter.
