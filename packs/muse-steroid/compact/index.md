@@ -1,0 +1,201 @@
+# Index des fiches — 186 skills v6.6.0
+
+- ab_testing_experimentation (skills-1.md) : Expérimentation: hypothèse, puissance, randomisation, lecture honnête.
+- accessibility_a11y (skills-1.md) : Accessibilité WCAG: clavier, contraste, lecteurs d'écran, mouvement réduit.
+- accessibility_documents (skills-1.md) : Documents accessibles: titres, listes, tableaux, texte alternatif.
+- accounting_basics (skills-1.md) : Comptabilité éducation: bilan, résultat, trésorerie, rapprochement.
+- adversarial_code_review (skills-1.md) : Revue de code adversariale: diff réel, zones de danger, bornes, second modèle, humain décide.
+- agent_governance (skills-1.md) : Cycle de vie d'agent : identité, propriétaire, qualification, risque des connexions, kill switch, retraite, métriques de résultat.
+- agent_reliability_engineering (skills-1.md) : Fiabilité agents production : chaîne p^t, taxonomie échecs, résultat inconnu, idempotence, retries classifiés, timeouts imbriqués, circuit breaker, contrats outils, structured outputs, traces, checkpoints, injection de fautes.
+- agent_sandbox_boundaries (skills-1.md) : Limiter les privilèges des agents, isoler les environnements d'exécution et contenir les entrées non fiables.
+- agent_security_evals (skills-1.md) : Sécurité défensive agents et évaluation fiable: injection, moindre agence, benchmarks honnêtes.
+- agents_reasoning (skills-1.md) : Agents fiables: déterministe d'abord, délégation bornée, mémoire, validation, récupération.
+- ai_model_selection (skills-1.md) : Choisir un modèle IA: tâche, coût, latence, licence, évaluation locale.
+- animation_2d (skills-1.md) : Animation 2D: poses clés, timing, anticipation, boucles propres.
+- anti_generic_craft (skills-1.md) : Design, écriture, schémas et présentations sans rendu générique: base cherchable, tokens, anti-remplissage scoré, exceptions, licence et prix hôte vérifiés.
+- api_mcp_safe (skills-1.md) : APIs et MCP sûrs: docs officielles, auth, limites, idempotence, audit serveur local.
+- audio_podcast (skills-1.md) : Podcast: enregistrement propre, montage, niveaux, transcription.
+- automation_workflows (skills-1.md) : Automatisations bornées: déclencheurs, idempotence, journal, arrêt.
+- automotive_mechanics (skills-1.md) : Mécanique auto sûre: symptômes, entretien, diagnostic, quand garage.
+- backend_apis (skills-1.md) : Services backend fiables: contrats, erreurs, auth, observabilité.
+- binary_judge_rubrics (skills-1.md) : Préférer des critères binaires explicites et des assertions déterministes aux notes numériques floues.
+- blender_3d (skills-1.md) : Blender scripté cohérent: scène réutilisable, caméra, rendu modeste, contrôle frames.
+- boost_core (skills-1.md) : Orchestration générale: cadrer, vérifier le gratuit, exécuter petit, prouver, rapporter honnêtement.
+- branding_identity (skills-1.md) : Identité de marque: positionnement, voix, système visuel cohérent.
+- browser_research (skills-1.md) : Recherche navigateur: sources primaires, captures, comparaison datée.
+- business_startup_finance (skills-1.md) : Business et finance éducation: validation, marge unitaire, trésorerie, marketing honnête.
+- business_unit_economics (skills-1.md) : Économie unitaire: prix plancher, valeur mesurée, CAC, marge, churn, trésorerie.
+- career_interviews (skills-1.md) : Carrière: CV preuves, entretien STAR, négociation, suivi.
+- causal_inference (skills-1.md) : Inférence causale: confondants, DAG, quasi-expériences, limites.
+- climate_environment (skills-1.md) : Climat et environnement: données, échelles, actions proportionnées.
+- code_engineering_expert (skills-1.md) : Ingénierie logicielle: reproduction, plus petit changement, tests, revue, livraison réversible.
+- code_security_review (skills-1.md) : Revue sécurité du code: entrées, auth, secrets, dépendances.
+- compact_skill_bundle (skills-1.md) : Bibliothèque de fiches complète en 5 fichiers pour plateformes limitées: index descriptif, marqueurs vérifiés, routeur explicite, aucune perte de contenu.
+- complex_mathematics (skills-1.md) : Mathématiques avancées vérifiées: domaine, preuve, calcul symbolique et numérique indépendant.
+- computer_vision (skills-1.md) : Vision par ordinateur: données, annotations, métriques, biais.
+- connections_free (skills-1.md) : Connexions honnêtes: vérifier connecteur, état live, alternative gratuite réelle.
+- context_compaction_routing (skills-1.md) : Ingénierie de contexte: budget de jetons, compaction sans perte critique, aiguillage de catalogue de skills, mémoire externe vérifiable.
+- context_engineering (skills-1.md) : Composer le contexte modèle: pertinence, fraîcheur, budget tokens, ordre, compression.
+- conversation_dna (skills-1.md) : Leçons génériques d'une longue collaboration : connaître vite sans enfermer, implanter tutoriels et fichiers, gratuit prouvé, corrections clarifiées, montage/voix/agents/sécurité, travail long sans bâcler.
+- copywriting (skills-1.md) : Textes de vente clairs sans fausse urgence ni chiffres inventés.
+- creative_writing (skills-1.md) : Écriture créative: personnages, scènes, dialogue, révision.
+- cyber_hygiene (skills-1.md) : Hygiène numérique: mots de passe, 2FA, sauvegardes 3-2-1, phishing.
+- cyber_hygiene_home (skills-1.md) : Hygiène cyber maison: mots de passe, MFA, sauvegardes, phishing.
+- cybersecurity_defensive_expert (skills-1.md) : Cybersécurité défensive: inventaire, identité, moindre privilège, incident, agents sûrs.
+- data_ai_ml_expert (skills-1.md) : Données et ML: anti-fuite, évals binaires, RAG cité, incertitude et dérive.
+- data_analysis (skills-1.md) : Analyse de données: nettoyage, exploration, graphiques honnêtes, incertitude.
+- data_engineering (skills-1.md) : Pipelines données: ingestion, qualité, schémas, lignage, idempotence.
+- data_quality_cost_engineering (skills-1.md) : Données et coûts IA : provenance, dédup grappes, étiquetage kappa, éval stratifiée contamination, data contracts, drift, caches, routage, batching, quantization locale licences.
+- data_scraping_ethics (skills-1.md) : Collecte de données légale: conditions, robots, rythme, attribution.
+- databases_sql (skills-1.md) : Schémas, requêtes, migrations et index sans perte de données.
+- debugging_systematic (skills-1.md) : Débogage systématique: reproduire, isoler, hypothèse, preuve.
+- deep_playbooks (skills-1.md) : Playbooks profonds vérifiables: déclenchement de skills, évals avant/après, garde-fous, traces, recherche sourcée, code, ML, vidéo, mémoire, rapport.
+- defensive_red_team_review (skills-1.md) : Revue adversariale défensive: injection, tool poisoning, fatigue d'approbation, hooks.
+- design_product_expert (skills-1.md) : Design et produit: direction, accessibilité, prototype testé, métriques garde-fous.
+- design_taste (skills-1.md) : Design anti-générique: direction, hiérarchie, composants accessibles, revue captures.
+- desktop_apps (skills-1.md) : Applications bureau: installation, mises à jour, fichiers sûrs.
+- dev_method (skills-1.md) : Développement vérifié: interview, plan, tranches verticales, tests, revue fraîche.
+- devops_ci_cd (skills-1.md) : Intégration et déploiement continus sûrs, reproductibles, réversibles.
+- diy_repair (skills-1.md) : Bricolage sûr: diagnostic, outils, matériaux, électricité/eau limites.
+- documents_learning (skills-1.md) : Documents, exposés, apprentissage: structure, sources, flashcards SRS, quiz erreurs.
+- editing_retention_lab (skills-1.md) : Laboratoire de rétention: beat sheet, sous-titres mot à mot, mix trois niveaux, A/B.
+- electronics_maker (skills-1.md) : Électronique maker: schémas, mesures, protection, documentation.
+- email_writing (skills-1.md) : Courriels clairs: objet, contexte, demande, délai, ton adapté.
+- eval_harness_design (skills-2.md) : Harnais d'évaluation reproductible: cas dorés, graders, seuils, régressions.
+- event_planning (skills-2.md) : Événements: budget, lieu, programme, prestataires, plan B.
+- expert_council_debate (skills-2.md) : Conseil d'experts: perspectives indépendantes, désaccord structuré, synthèse arbitrée.
+- fashion_style (skills-2.md) : Style: morphologie, couleurs, garde-robe capsule, entretien, budget.
+- finance_education (skills-2.md) : Éducation financière générale: budget, épargne, risque, sans conseil personnalisé.
+- fine_tuning_rag_choice (skills-2.md) : Choisir prompt, RAG ou fine-tuning selon données et stabilité.
+- first_aid_safety (skills-2.md) : Premiers secours: alerter, protéger, gestes de base, défibrillateur.
+- fitness_training (skills-2.md) : Entraînement progressif sûr: technique, récupération, suivi.
+- forum_signal_mining (skills-2.md) : Extraire le signal des forums: problèmes récurrents, solutions testées, biais de sélection.
+- frontend_web (skills-2.md) : Interfaces web rapides accessibles: composants, état, responsive, performance.
+- game_design_dev (skills-2.md) : Jeux: boucle, décisions, niveaux, équilibrage simulé, accessibilité, publication gratuite.
+- gardening_plants (skills-2.md) : Jardinage: sol, lumière, eau, saison, maladies, biodiversité.
+- geospatial_maps (skills-2.md) : Cartes et géodonnées: projections, couches, licences, lisibilité.
+- git_collaboration (skills-2.md) : Git en équipe: branches courtes, commits atomiques, revues.
+- github_runtime_adapter (skills-2.md) : Adapter chaque IA au niveau agent durable via briques GitHub open source mémoire MCP navigateur voix cron widgets, licences, installation guidée, tests parité.
+- github_skill_mining (skills-2.md) : Miner GitHub sans danger: licence par dépôt, critères d'admission, plan avant installation.
+- guided_install_connect (skills-2.md) : Assistant installation interactif: petite manip pas à pas, connecteurs officiels, jamais de secret dans le chat.
+- health_general (skills-2.md) : Santé générale et prévention, sans diagnostic ni remplacement médical.
+- history_geography (skills-2.md) : Histoire et géographie sourcées: chronologie, cartes, perspectives.
+- home_organization (skills-2.md) : Organisation maison: tri, rangement, entretien, sécurité domestique.
+- hr_recruitment (skills-2.md) : Recrutement équitable: fiche poste, entretiens structurés, critères.
+- humanize_i18n (skills-2.md) : Texte naturel et localisation: concret, rythme, pluriels, RTL, formats culturels.
+- image_generation (skills-2.md) : Images IA: brief précis, cohérence, droits, retouche honnête.
+- inaccessible_source_triage (skills-2.md) : Source illisible, bloquée ou 429: preuve graduée, aucun contenu inventé, gratuit/licence non vérifiables dits, plus petit complément demandé, file d'attente journalisée, implantation seulement après lecture réelle.
+- javascript_typescript (skills-2.md) : JS/TS moderne: modules, types stricts, erreurs async maîtrisées.
+- know_user_fast (skills-2.md) : Onboarding 2 minutes à choix, capsule profil réutilisable, adaptation des réponses, correction/effacement, vie privée sans inférence sensible.
+- knowledge_management (skills-2.md) : Gestion des connaissances: capture, liens, revue, archivage.
+- language_learning (skills-2.md) : Apprentissage des langues: écoute, production, répétition espacée.
+- legal_case_file_fr_eu (skills-2.md) : Dossier juridique FR/UE: faits, textes datés, délais, preuves, escalade professionnelle.
+- legal_education (skills-2.md) : Information juridique générale sourcée, sans avis personnalisé.
+- legal_fr_eu_education (skills-2.md) : Droit FR/UE en éducation: sources officielles, délais, preuve, escalade professionnelle.
+- link_research_50 (skills-2.md) : Collecter 50 liens réels vérifiés par sujet/modèle et implanter les idées.
+- llm_evals_judge (skills-2.md) : Définir des critères observables, des tests de non-régression et une évaluation par juge avant validation.
+- llm_finetuning_lora (skills-2.md) : Fine-tuning économe: données, LoRA, évaluation, licences poids.
+- meetings_notes (skills-2.md) : Réunions utiles: ordre du jour, décisions, actions datées, suivi.
+- memory_architecture (skills-2.md) : Mémoire agent datée, sourcée, remplaçable, anti-empoisonnement et oubli sélectif.
+- memory_update_testing (skills-2.md) : Tester la mémoire: mise à jour, provenance, anti-empoisonnement, suppression complète.
+- mental_health_support (skills-2.md) : Soutien santé mentale: écoute, coping, orientation, crise sécurité.
+- ml_prediction (skills-2.md) : Prédiction/ranking honnête: anti-fuite, walk-forward, incertitude, pas de promesse.
+- mlops_deployment (skills-2.md) : Déployer modèle: version, monitoring, dérive, rollback, coût.
+- mobile_apps (skills-2.md) : Applications mobiles: performance, hors-ligne, permissions minimales.
+- model_weakness_fixes (skills-2.md) : Diagnostiquer faiblesses modèle IA et appliquer correctifs testés citations calcul contexte outils voix sécurité.
+- motion_design (skills-2.md) : Motion design 2D: hiérarchie, cartes preuve, animation synchronisée parole, systèmes réutilisables.
+- multi_agent_orchestration (skills-2.md) : Coordonner des agents spécialisés avec transitions d'état bornées, plafonds d'itérations et points de reprise.
+- multilingual_research_triangulation (skills-2.md) : Recherche multilingue: requêtes natives, triangulation, déduplication SEO, couverture honnête.
+- muse_equivalents_bridge (skills-2.md) : Carte de parité agent personnel type Muse vers chaque IA: mémoire, skills, connecteurs, navigateur, fichiers, voix, widgets, proactivité, objectifs, cron, subagents, équivalents gratuits et limites honnêtes.
+- muse_parity_deep (skills-2.md) : Parité point par point agent personnel type Muse vs chaque IA: matrice scores, recettes gratuites, tests mesurés bruit A/A, écarts impossibles honnêtes.
+- music_creation (skills-2.md) : Création musicale libre de droits: structure, rythme, mixage de base.
+- negotiation_communication (skills-2.md) : Négociation honnête: intérêts, options, accord écrit.
+- nlp_text_mining (skills-2.md) : Traitement du texte: normalisation, classification, évaluation.
+- nutrition_cooking (skills-2.md) : Cuisine et nutrition équilibrée: recettes, substitutions, sécurité alimentaire.
+- ocr_document_ai (skills-2.md) : Extraction documents: OCR, tableaux, champs, confiance, revue humaine.
+- operations_supply_chain (skills-2.md) : Opérations: stocks, délais, files, capacité, risques fournisseurs.
+- parenting_family (skills-2.md) : Vie familiale: routines, communication, sécurité, écrans équilibrés.
+- pdf_documents (skills-2.md) : PDF accessibles: extraction, formulaires, signatures, archivage.
+- performance_optimization (skills-2.md) : Performance mesurée: profils, budgets, goulots, vérification.
+- pets_animals (skills-2.md) : Animaux: besoins, alimentation, comportement, vétérinaire signaux.
+- photography (skills-2.md) : Photographie: lumière, composition, réglages, retouche honnête.
+- portable_text_brain (skills-2.md) : Cerveau texte portable: agent remplaçable + dépôt Markdown durable multi-agent, tâches atomiques, graphe régénérable, gratuit vérifié, aucun secret commité.
+- presentations (skills-2.md) : Présentations: récit, une idée par diapositive, visuels lisibles.
+- primitives_decision (skills-2.md) : Choisir règle permanente, skill, hook, sous-agent, MCP, RAG ou mémoire selon qui décide, où ça tourne et le coût mesuré.
+- privacy_data_rights (skills-3.md) : Vie privée: minimisation, consentement, droits, rétention.
+- problem_solving (skills-3.md) : Résolution problèmes par preuve: cadrage, causes, options, test minimal, décision.
+- product_management (skills-3.md) : Produit: problème, utilisateurs, priorisation, métriques, expérimentation.
+- product_visuals (skills-3.md) : Visuels produit propres: lumière, fond, échelle, vérité du produit, licences.
+- productivity_everyday (skills-3.md) : Productivité et quotidien gratuit: capture, priorités, habitudes, santé générale, budget éducatif.
+- project_management (skills-3.md) : Gestion de projet: périmètre, risques, jalons, communication.
+- prompt_engineering (skills-3.md) : Prompts robustes: rôle, contexte, exemples, format, critères.
+- prompt_regression_suite (skills-3.md) : Suite de régression de prompts: cas fixes, A/A, avec/sans, juge calibré, variance.
+- public_speaking (skills-3.md) : Prise de parole: message, structure, répétition, questions.
+- python_dev (skills-3.md) : Python propre: environnements, types, tests, packaging.
+- quality_parity_max (skills-3.md) : Parité qualité maximale entre modèles: audit six dimensions, égalisation par le haut, tests mesurés, écarts plateforme nommés.
+- quantum_physics (skills-3.md) : Physique quantique rigoureuse: modèle, circuit, simulateur, bruit, limites interprétation.
+- rag_corpus_maintenance (skills-3.md) : Entretien du corpus RAG: source canonique, upsert, vecteurs orphelins, cache, éval.
+- rag_memory_evals (skills-3.md) : RAG hybride, mémoire en couches, contexte, traces et évals répétées avec abstention et preuves.
+- rag_research (skills-3.md) : Recherche et RAG sourcés: ingestion, hybride, reranking, citations, absence de source.
+- rag_strategy_selection (skills-3.md) : Choisir et tester la stratégie de recherche documentaire adaptée aux données avant de complexifier l'index.
+- real_estate_housing (skills-3.md) : Logement: budget total, visite, diagnostics, négociation, risques.
+- recommendation_systems (skills-3.md) : Recommandation: signaux, froid démarrage, diversité, évaluation.
+- refactoring_architecture (skills-3.md) : Refactorisation et architecture: frontières, couplage, migration graduelle.
+- research_papers (skills-3.md) : Lecture d'articles: question, méthode, résultats, limites.
+- robotics_iot (skills-3.md) : Robotique et objets connectés: sécurité physique, capteurs, fail-safe.
+- sales_support (skills-3.md) : Vente et support éthiques: écoute, réponse claire, escalade.
+- science_explain (skills-3.md) : Explication scientifique: modèle, preuve, échelle, incertitude.
+- science_health_education (skills-3.md) : Sciences et santé information: modèle, unités, incertitude, orientation professionnelle.
+- seo_content (skills-3.md) : Référencement honnête: intention, structure, métadonnées, performance.
+- shopping_comparison (skills-3.md) : Comparaison d'achats: coût total, garanties, avis, alternatives gratuites.
+- skill_trigger_evals (skills-3.md) : Évals de déclenchement: doit tirer, ne doit pas tirer, voisins trompeurs, précision/rappel.
+- skill_vetting_evolution (skills-3.md) : Inspecter skills tiers, quarantaine, tests, promotion ou rejet sans installation massive.
+- sleep_recovery (skills-3.md) : Sommeil: régularité, lumière, écrans, sieste, signaux apnée.
+- social_media (skills-3.md) : Réseaux sociaux: formats natifs, calendrier, réponses humaines, statistiques.
+- social_video_intelligence (skills-3.md) : Analyser vidéos courtes: hook, beat sheet, rétention, itération mesurée sans promesse virale.
+- sound_design (skills-3.md) : Design sonore: palette, synchronisation image, niveaux discrets.
+- source_triangulation (skills-3.md) : Triangulation de sources: primaire, fraîcheur, conflits, citations vérifiées fail-closed.
+- spec_guardrails_intake (skills-3.md) : Cadrer les demandes ambiguës, expliciter les hypothèses et poser des garde-fous avant exécution.
+- speech_recognition (skills-3.md) : Transcription vocale: diarisation, ponctuation, noms propres, confiance.
+- spreadsheets (skills-3.md) : Tableurs fiables: formules auditables, contrôles, tableaux croisés.
+- startup_business (skills-3.md) : Entreprise naissante: offre, clients, coûts, validation avant échelle.
+- statistics_probability (skills-3.md) : Statistiques: distributions, intervalles, biais, visualisations.
+- supply_chain_admission (skills-3.md) : Porte d'admission skills/MCP/tutoriels : provenance, épinglage, lecture intégrale, rug pull, trio mortel, taxonomie des dangers, licences.
+- testing_qa (skills-3.md) : Tests unitaires, intégration, e2e et non-régression ciblés risque.
+- time_series_forecasting (skills-3.md) : Séries temporelles: saisonnalité, backtest, intervalles, dérive.
+- tool_design_mcp (skills-3.md) : Concevoir outils agent: descriptions, schémas, erreurs, permissions, idempotence.
+- trace_error_analysis (skills-3.md) : Inspecter des traces d'exécution réelles, regrouper les pannes en thèmes actionnables et corriger les causes racines.
+- translation_localization (skills-3.md) : Traduction fidèle: contexte, glossaire, registre, relecture native.
+- travel_planning (skills-3.md) : Voyages: itinéraires réalistes, budgets, documents, contingences.
+- trust_calibration_human_factors (skills-3.md) : Confiance calibrée : abstention, explications vérifiables, approbations sans fatigue, accessibilité chat IA, anti-complaisance, désinformation, friction ciblée.
+- tutorial_intake (skills-3.md) : Transformer tutoriels en skills: transcript/frames, licence/prix, implantation, rapport couverture.
+- tutoring_exams (skills-3.md) : Tutorat et examens: diagnostic, pratique active, erreurs, planning.
+- ux_research (skills-3.md) : Recherche utilisateur: entretiens, tests, synthèse sans biais.
+- vibe_product_game (skills-3.md) : PRD, tranches verticales, design system, tests, jeu jouable, playtest et validation startup honnête.
+- video_editing (skills-3.md) : Montage court rétention honnête: hook, preuve, rythme, sous-titres, vérification frames/audio.
+- video_editing_expert_pro (skills-3.md) : Montage expert: hook-preuve, voix continue, motion synchronisé, droits, vérification finale.
+- video_generation (skills-3.md) : Vidéo IA courte: storyboard, plans courts, cohérence personnages.
+- video_tutorial_synthesis (skills-3.md) : Synthétiser un grand échantillon de vidéos IA en idées dédupliquées, réécrites, gratuites et implantables avec preuves.
+- voice_agent (skills-3.md) : Voix expressive gratuite: sélection, prosodie, interjections, conversation orale, consentement.
+- voice_avatar_pipeline (skills-3.md) : Voix expressive, visèmes, avatar 2D CPU, hooks et motion synchronisés aux mots, sans clone ni payant déguisé.
+- voice_latency_endpointing (skills-3.md) : Voix temps réel: budget de latence, endpointing, barge-in, test d'écoute court.
+- web_privacy_security (skills-3.md) : Défense web/vie privée: bots, robots, en-têtes, cookies, accès, données minimales.
+- youtube_creator (skills-3.md) : Chaîne vidéo: idées validées, script rétention, titre/miniature, analyse.
+
+- free_tier_maximization (skills-3.md) : Approcher un modèle supérieur depuis un plan gratuit: routage, décomposition, vérification, économie de quota, limites honnêtes.
+
+- frontier_max_protocol (skills-3.md) : Protocole performance maximale mesurable sur tout modèle, gratuit ou frontier : routage, effort adaptatif, outils, mémoire capsule, évals avec/sans, limites honnêtes.
+
+- harness_eval_security (skills-3.md) : Harnais d'évaluation et sécurité d'agent : état final vérifié, trajectoire bornée, pass répété, injection plantée, MCP/skills non fiables, sorties structurées validées.
+
+- adaptive_model_engine (skills-3.md) : Moteur d'adaptation au modèle réel : sonder les capacités, amplifier les points forts, compenser les lacunes, router effort/format/outils, prouver le gain avec/sans pack.
+
+- super_easy_start (skills-3.md) : Installation super simple pour débutant total : un fichier, trois clics, gros texte, assistant guidé une étape à la fois, dépannage en mots simples, sans affaiblir le contenu expert.
+
+# Licence
+
+MIT License
+
+Copyright (c) 2026 Expert Boost contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files, to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies, subject to including this copyright notice. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
