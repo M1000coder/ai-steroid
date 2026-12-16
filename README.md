@@ -14,6 +14,28 @@ AI Steroid is a free, open-source instruction pack that makes your AI work like 
 
 No account creation by us. No payment. No personal data. MIT license.
 
+## Best file for each AI (take only yours)
+
+You do **not** need every file. Take the single best file for your AI:
+`Claude-Steroid.zip`, `ChatGPT-Steroid.zip`, `Gemini-Steroid.zip`, `DeepSeek-Steroid.zip`,
+`Muse-Steroid.zip`, `Grok-Steroid.zip`, `Copilot-Steroid.zip`, `Llama-Ollama-Steroid.zip`,
+`Mistral-Steroid.zip`, `Qwen-Steroid.zip`, `Perplexity-Steroid.zip`, or `Universal-Steroid.zip`.
+Each one already contains the full 186-skill content adapted to that model.
+The `-FULL` files are only for advanced users who want every folder, script, and test.
+
+## When does it work? What can you do with it?
+
+It works as soon as the file is installed and you start a **new chat** with the TAC
+sentence below. From then on, your AI should: ask simple questions first, pick the right
+expert method by itself, check facts and sources, test its own work, warn you about scams,
+payment traps, and prompt injection, and adapt its effort to your model and plan.
+
+Concrete things to try: write or fix code, plan a video edit shot by shot, check a
+suspicious message, understand a letter or contract in plain words, build a business plan,
+learn a hard topic step by step, debug a car or computer problem safely, write a letter,
+compare products, or prepare a lesson. If the AI answers like before, start a new chat and
+paste the TAC sentence again.
+
 ## Pick your AI
 
 | AI | Pack | Best route |
