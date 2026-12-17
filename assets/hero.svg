@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Segoe UI,Arial,sans-serif">
+<rect width="1600" height="900" fill="#0d1126"/>
+<text x="72" y="130" font-size="84" font-weight="700" fill="#ffffff">AI Steroid</text>
+<text x="72" y="185" font-size="36" fill="#bec8eb">One file per AI. 186 skills. Expert mode in 3 clicks.</text>
+<rect x="72" y="240" width="1456" height="560" rx="22" fill="#111422" stroke="#465082" stroke-width="2"/>
+<rect x="72" y="240" width="1456" height="52" rx="22" fill="#1a1e32"/>
+<rect x="72" y="270" width="1456" height="22" fill="#1a1e32"/>
+<circle cx="105" cy="266" r="9" fill="#ff5f56"/><circle cx="139" cy="266" r="9" fill="#ffbd2e"/><circle cx="173" cy="266" r="9" fill="#27c93f"/>
+<text x="215" y="275" font-size="21" fill="#aab4d7" font-family="Consolas,monospace">12 packs - pick only yours - free - MIT</text>
+
+<rect x="110" y="315" width="327" height="95" rx="16" fill="#1e2442" stroke="#465082" stroke-width="2"/><circle cx="145" cy="362" r="13" fill="#ff9e64"/><text x="174" y="359" font-size="30" font-weight="700" fill="#ffffff">Claude</text><text x="174" y="387" font-size="19" fill="#aab4d7">186 skills</text>
+<rect x="461" y="315" width="327" height="95" rx="16" fill="#1e2442" stroke="#465082" stroke-width="2"/><circle cx="496" cy="362" r="13" fill="#34c77b"/><text x="525" y="359" font-size="30" font-weight="700" fill="#ffffff">ChatGPT</text><text x="525" y="387" font-size="19" fill="#aab4d7">186 skills</text>
+<rect x="812" y="315" width="327" height="95" rx="16" fill="#1e2442" stroke="#465082" stroke-width="2"/><circle cx="847" cy="362" r="13" fill="#5aa2ff"/><text x="876" y="359" font-size="30" font-weight="700" fill="#ffffff">Gemini</text><text x="876" y="387" font-size="19" fill="#aab4d7">186 skills</text>
+<rect x="1163" y="315" width="327" height="95" rx="16" fill="#1e2442" stroke="#465082" stroke-width="2"/><circle cx="1198" cy="362" r="13" fill="#7c6cff"/><text x="1227" y="359" font-size="30" font-weight="700" fill="#ffffff">DeepSeek</text><text x="1227" y="387" font-size="19" fill="#aab4d7">186 skills</text>
+<rect x="110" y="428" width="327" height="95" rx="16" fill="#1e2442" stroke="#465082" stroke-width="2"/><circle cx="145" cy="475" r="13" fill="#ff6b9d"/><text x="174" y="472" font-size="30" font-weight="700" fill="#ffffff">Muse</text><text x="174" y="500" font-size="19" fill="#aab4d7">186 skills</text>
+<rect x="461" y="428" width="327" height="95" rx="16" fill="#1e2442" stroke="#465082" stroke-width="2"/><circle cx="496" cy="475" r="13" fill="#e8ecff"/><text x="525" y="472" font-size="30" font-weight="700" fill="#ffffff">Grok</text><text x="525" y="500" font-size="19" fill="#aab4d7">186 skills</text>
+<rect x="812" y="428" width="327" height="95" rx="16" fill="#1e2442" stroke="#465082" stroke-width="2"/><circle cx="847" cy="475" r="13" fill="#38c6d9"/><text x="876" y="472" font-size="30" font-weight="700" fill="#ffffff">Copilot</text><text x="876" y="500" font-size="19" fill="#aab4d7">186 skills</text>
+<rect x="1163" y="428" width="327" height="95" rx="16" fill="#1e2442" stroke="#465082" stroke-width="2"/><circle cx="1198" cy="475" r="13" fill="#f2c94c"/><text x="1227" y="472" font-size="30" font-weight="700" fill="#ffffff">Llama</text><text x="1227" y="500" font-size="19" fill="#aab4d7">186 skills</text>
+<rect x="110" y="541" width="327" height="95" rx="16" fill="#1e2442" stroke="#465082" stroke-width="2"/><circle cx="145" cy="588" r="13" fill="#ff7a59"/><text x="174" y="585" font-size="30" font-weight="700" fill="#ffffff">Mistral</text><text x="174" y="613" font-size="19" fill="#aab4d7">186 skills</text>
+<rect x="461" y="541" width="327" height="95" rx="16" fill="#1e2442" stroke="#465082" stroke-width="2"/><circle cx="496" cy="588" r="13" fill="#9b7bff"/><text x="525" y="585" font-size="30" font-weight="700" fill="#ffffff">Qwen</text><text x="525" y="613" font-size="19" fill="#aab4d7">186 skills</text>
+<rect x="812" y="541" width="327" height="95" rx="16" fill="#1e2442" stroke="#465082" stroke-width="2"/><circle cx="847" cy="588" r="13" fill="#2fd4c4"/><text x="876" y="585" font-size="30" font-weight="700" fill="#ffffff">Perplexity</text><text x="876" y="613" font-size="19" fill="#aab4d7">186 skills</text>
+<rect x="1163" y="541" width="327" height="95" rx="16" fill="#1e2442" stroke="#465082" stroke-width="2"/><circle cx="1198" cy="588" r="13" fill="#8cf0be"/><text x="1227" y="585" font-size="30" font-weight="700" fill="#ffffff">Universal</text><text x="1227" y="613" font-size="19" fill="#aab4d7">186 skills</text>
+<rect x="290" y="680" width="300" height="64" rx="16" fill="#1a1e32" stroke="#5aa2ff" stroke-width="3"/><text x="440" y="722" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">TASK</text>
+<path d="M598 712 H624 M612 700 L628 712 L612 724" stroke="#bec8eb" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="635" y="680" width="300" height="64" rx="16" fill="#1a1e32" stroke="#f2c94c" stroke-width="3"/><text x="785" y="722" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">ROUTE</text>
+<path d="M943 712 H969 M957 700 L973 712 L957 724" stroke="#bec8eb" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="980" y="680" width="300" height="64" rx="16" fill="#1a1e32" stroke="#34c77b" stroke-width="3"/><text x="1130" y="722" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">VERIFY</text>
+<g font-size="20" font-weight="700" fill="#141830">
+<rect x="72" y="828" width="98" height="42" rx="21" fill="#8cf0be"/><text x="121" y="856" text-anchor="middle">FREE</text>
+<rect x="185" y="828" width="84" height="42" rx="21" fill="#8cf0be"/><text x="227" y="856" text-anchor="middle">MIT</text>
+<rect x="284" y="828" width="192" height="42" rx="21" fill="#8cf0be"/><text x="380" y="856" text-anchor="middle">12 AI PACKS</text>
+<rect x="491" y="828" width="179" height="42" rx="21" fill="#8cf0be"/><text x="580" y="856" text-anchor="middle">186 SKILLS</text>
+<rect x="685" y="828" width="152" height="42" rx="21" fill="#8cf0be"/><text x="761" y="856" text-anchor="middle">3 CLICKS</text>
+</g></svg>

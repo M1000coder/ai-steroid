@@ -2,6 +2,12 @@
 
 **One file. Any AI. Expert mode in 3 clicks.**
 
+![AI Steroid — 12 AI packs with 186 skills each, flowing from task to routing to verification](assets/hero.svg)
+
+**Problem:** A free AI often answers generically, skips checks, and adapts poorly to your model and plan.
+**Result:** One adapted file per AI (12 packs, 186 skills) that routes each task to the right method and verifies its work — instructions, not model training.
+**Try it:** Open your AI's folder in [`packs/`](packs/) (or its file in Releases, if one is published), install it where your AI accepts skills or project files, then paste: `I am a beginner. Guide me one simple step at a time. Never ask for my password, code, API key, or bank card.`
+
 AI Steroid is a free, open-source instruction pack that makes your AI work like a disciplined expert team: it routes each task to the right method, checks facts, tests its work, protects you from scams and prompt injection, and adapts to your model and plan.
 
 > "Steroid" is a metaphor for a performance boost. This is software instructions, not medicine, not doping, and not a model upgrade.
