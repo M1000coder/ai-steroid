@@ -18,7 +18,7 @@ AI Steroid is a free, open-source instruction pack that makes your AI work like 
 2. Upload it where your AI accepts skills, project files, knowledge, or custom instructions.
 3. Paste: `I am a beginner. Guide me one simple step at a time. Never ask for my password, code, API key, or bank card.`
 
-No account creation by us. No payment. No personal data. MIT license.
+No account creation by us. No payment. No personal data.
 
 ## Best file for each AI (take only yours)
 
@@ -155,7 +155,7 @@ a 60-second TikTok editing plan, and a small business cost model. Full questions
 
 ## FAQ
 
-- **Is it really free?** Yes. MIT license, no account with us, no payment. Your AI service's
+- **Is it really free?** Yes. No account with us, no payment. Your AI service's
   own free-plan quotas still apply.
 - **Does it train my AI?** No. These are instruction files. They add method, routing and
   verification — not new model weights, permanent memory, a browser, or paid quotas.
